@@ -1,9 +1,15 @@
+import { MainLayout } from './components/Layout/MainLayout';
+import { AssetPanel } from './components/AssetPanel/AssetPanel';
+import { Preview } from './components/Preview/Preview';
+import { Timeline } from './components/Timeline/Timeline';
+
 function App() {
   return (
-    <div>
-      <h1>WebCut Pro</h1>
-      <p>视频编辑器正在初始化...</p>
-    </div>
+    <MainLayout
+      assetPanel={<AssetPanel />}
+      preview={<Preview />}
+      timeline={<Timeline />}
+    />
   );
 }
 
